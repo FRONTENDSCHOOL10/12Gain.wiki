@@ -1,0 +1,36 @@
+<br/>
+
+# React Final Project
+
+### Welcome to the 12Gain wiki!
+<br/>
+
+###  Members 
+
+| 형시영 | 김승수 | 박소연 | 김지윤 |
+|----------|----------|----------|----------|
+| ENTP  | ISTP  | ISFP  | ENFP |
+| [Github](https://github.com/hyoungsiyoung)   | [Github](https://github.com/seungsu-K)   | [Github](https://github.com/soyeonpaark)   | [Github](https://github.com/Yooniverse42)   |
+
+<br/><br/>
+
+---
+
+<br/>
+
+## 소개 
+
+<br/><br/>
+
+**기술 스택** <br/>
+
+<div markdown="1" class="vertical-table">
+
+| 도구                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **기술 스택**          | <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>                                                                                                                                                                                                                                                                                      |
+| **라이브러리 및 도구** | ![image](https://github.com/user-attachments/assets/09e6d9c9-db9a-4d72-a8d6-def080a4c630) <img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"/> <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"/> |
+| **개발 도구**          | <img src="https://img.shields.io/badge/Visual Studio Code-3E8DCC?style=for-the-badge&logo=&logoColor=white"/> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black"/> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white"/>                                                                                                                                                                                                                                                                               |
+| **배포**               | <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+
+<br/><br/><br/>
