@@ -9,7 +9,7 @@
 
 | 형시영 | 김승수 | 박소연 | 김지윤 |
 |----------|----------|----------|----------|
-| ENTP  | ISTP  | ISFP  | ENFP |
+| ENTP  | ISTP  | ISFP  | ISFP |
 | [Github](https://github.com/hyoungsiyoung)   | [Github](https://github.com/seungsu-K)   | [Github](https://github.com/soyeonpaark)   | [Github](https://github.com/Yooniverse42)   |
 
 <br/><br/>
