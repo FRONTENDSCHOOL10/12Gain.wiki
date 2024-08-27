@@ -1,8 +1,8 @@
 ## [HOME](https://github.com/FRONTENDSCHOOL10/12Gain/wiki)
 
 ## Rules
-- [Commit Convention](https://github.com/FRONTENDSCHOOL10/12Gain/wiki/git-convention)
-- [git flow branch]()
+- [Commit Convention](https://github.com/FRONTENDSCHOOL10/12Gain/wiki/commit-convention)
+- [Branch Convention](https://github.com/FRONTENDSCHOOL10/12Gain/wiki/git-convention)
 - [Coding Convention]()
 
 ## History
