@@ -20,7 +20,7 @@
 
 
 
-**기술 스택** <br/>
+### 기술 스택
 
 <div markdown="1" class="vertical-table">
 
