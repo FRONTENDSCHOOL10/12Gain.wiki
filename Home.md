@@ -5,6 +5,8 @@
 ### Welcome to the 12Gain wiki!
 <br/>
 
+## 소개 
+
 ###  Members 
 
 | 형시영 | 김승수 | 박소연 | 김지윤 |
@@ -12,15 +14,11 @@
 | ENTP  | ISTP  | ISFP  | ISFP |
 | [Github](https://github.com/hyoungsiyoung)   | [Github](https://github.com/seungsu-K)   | [Github](https://github.com/soyeonpaark)   | [Github](https://github.com/Yooniverse42)   |
 
-<br/><br/>
+<br/><br/><br/>
 
----
 
-<br/>
 
-## 소개 
 
-<br/><br/>
 
 **기술 스택** <br/>
 
@@ -34,3 +32,14 @@
 | **배포**               | <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
 <br/><br/><br/>
+
+### 데일리 스크럼
+|일|월|화|수|목|금|토|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+||26|27|28|29|30|31|
+|1|2|3|4|5|6|7|
+|8|9|10|11|12|13|14|
+|15|16|17|18|19|20|21|
+|22|23|24|||||
+
+기간 : 24년 8월 26일 ~ 24년 9월 24일
