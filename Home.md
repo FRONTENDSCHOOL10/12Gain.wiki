@@ -47,3 +47,4 @@
 [0826]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0826
 [0827]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0827
 [0828]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0828
+[0829]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0829
