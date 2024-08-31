@@ -9,6 +9,16 @@
     - HTML class 속성 : BEM 방식 (block__element--요소 상태)
     - CSS 중첩은 3단계까지만
     - CSS 크기 단위 : rem
+    - CSS 속성 순서
+        1. display (관련속성:visibility)
+        2. position (관련속성:top,right,bottom,left,z-index)
+        3. width & height
+        4. margin & padding
+        5. border
+        6. background
+        7. font
+        8. animation
+        9. 기타
 
 
 - ***JS***
