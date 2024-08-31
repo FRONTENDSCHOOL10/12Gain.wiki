@@ -4,6 +4,7 @@
 - bugfix : 버그 수정 (에러 수정)
 - comment : 필요한 주석 추가 및 변경
 - style : CSS 등 사용자 UI 디자인 변경
+- merge : git 충돌 병합
 - etc : 위에 해당되지 않는 사항
 
 > ex )
