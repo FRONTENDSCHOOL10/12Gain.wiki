@@ -52,4 +52,4 @@
 [0902]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0902
 [0903]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0903
 [0904]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0904
-[05]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0905
+[0905]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0905
