@@ -16,7 +16,10 @@
 
 <br/><br/><br/>
 
-![QR Code]()
+## QR Code
+
+![QR Code](./assets/qr-code.png)
+
 
 
 ### 기술 스택
