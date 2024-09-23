@@ -33,8 +33,7 @@
 
 <br/><br/><br/>
 
-## 02. 구현 기능 ⚙
-
+### 기술 스택
 <div markdown="1" class="vertical-table">
 
 | 도구                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
@@ -45,6 +44,14 @@
 | **배포**               | <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
 <br/><br/><br/>
+
+## 02. 구현 기능 ⚙
+
+<br/>
+
+- [기능 구현](https://github.com/FRONTENDSCHOOL10/12gain/wiki/)
+
+<br/>
 
 ## 03. 문서 🗂
 
