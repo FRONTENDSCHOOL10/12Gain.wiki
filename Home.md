@@ -26,15 +26,14 @@
 ---
 
 ## QR Code
-
 ![QR Code]()
 
 **배포**
-### [유앤밋](https://zippy-crumble-c0296a.netlify.app/)
+[유앤밋](https://zippy-crumble-c0296a.netlify.app/)
 
 <br/><br/><br/>
 
-### 기술 스택
+## 02. 구현 기능 ⚙
 
 <div markdown="1" class="vertical-table">
 
