@@ -3,6 +3,8 @@
 # React Final Project
 
 ### Welcome to the 12Gain wiki!
+<img src="https://files.oaiusercontent.com/file-Q0LfJXx3SDd04KFHFwKYCUGR?se=2024-09-23T09%3A48%3A07Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dmaxresdefault%2520%25E1%2584%258B%25E1%2585%25A9%25E1%2584%2592%25E1%2585%25AE%25202.32.25.jpg" alt="maxresdefault" width="300" height="300">
+
 <br/>
 
 ## 소개 
