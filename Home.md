@@ -47,6 +47,8 @@
 
 <br/><br/><br/>
 
+## 03. 문서 🗂
+
 ### 데일리 스크럼
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -71,3 +73,6 @@
 [0909]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0909
 [0910]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0910
 [0911]: https://github.com/FRONTENDSCHOOL10/12Gain/wiki/0911
+
+<br/><br/>
+<br/>
