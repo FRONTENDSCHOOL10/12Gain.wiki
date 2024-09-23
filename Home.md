@@ -18,9 +18,9 @@
 
 ## QR Code
 
-![QR Code](./assets/qr-code.png)
+![QR Code]()
 
-
+<br/><br/><br/>
 
 ### 기술 스택
 
