@@ -25,11 +25,12 @@
 
 ---
 
+## 01. 프로젝트 소개 📝
+
+###  [유앤밋(U&M) 파이널 프로젝트](https://uandmeet.netlify.app/)
+
 ## QR Code
 ![QR Code]()
-
-**배포**
-[유앤밋](https://zippy-crumble-c0296a.netlify.app/)
 
 <br/><br/><br/>
 
