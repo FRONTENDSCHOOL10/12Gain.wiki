@@ -34,6 +34,12 @@
 
 <br/><br/><br/>
 
+**소개**
+- 가볍게 만나 부담 없이 다양한 운동 모임을 찾아 즐길 수 있는 앱 서비스
+
+<br/><br/>
+
+
 ### 기술 스택
 <div markdown="1" class="vertical-table">
 
