@@ -16,7 +16,7 @@
 
 <br/><br/><br/>
 
-![QR Code](![frame](https://github.com/user-attachments/assets/97910577-3dd8-4732-9842-33fbf00bb43b))
+![QR Code]()
 
 
 ### 기술 스택
