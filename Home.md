@@ -63,6 +63,8 @@
 ## 03. 문서 🗂
 
 - [제품 백로그(요구 사항 분석서)](https://docs.google.com/spreadsheets/d/1juPmRuqia2NixtPb4ywjcw0-UyZa3qw-Lq4hFYZBGmY/edit?gid=1190420164#gid=1190420164)
+- [트러블 슈팅(Trouble-shooting)](https://euid.notion.site/12-b593ad8a101246c790faa91c7eac5f4c) / (https://euid.notion.site/12-9d73a8c1cd344b9e9ff820d46d54765a)
+
 
 ### 데일리 스크럼
 |일|월|화|수|목|금|토|
